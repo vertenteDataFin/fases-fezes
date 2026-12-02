@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fases-e-fezes-v31';
+const CACHE_NAME = 'fases-e-fezes-v32';
 
 // Fontes do Google e scripts do Firebase vêm de fora do site, com endereço versionado:
 // ficam num cache próprio que sobrevive às atualizações do app.
@@ -11,15 +11,15 @@ const TEMPO_MAX_REDE_MS = 3500;
 // Sem estes o app não abre offline: se falhar, a instalação falha e a versão anterior continua valendo
 const ARQUIVOS_OBRIGATORIOS = [
   './',
-  'flutter_bootstrap.js?v=31',
-  'main.dart.js?v=31',
+  'flutter_bootstrap.js?v=32',
+  'main.dart.js?v=32',
 ];
 
 const ARQUIVOS_EXTRAS = [
   'index.html',
-  'manifest.json?v=31',
-  'favicon.png?v=31',
-  'icons/app-logo-192.png?v=31',
+  'manifest.json?v=32',
+  'favicon.png?v=32',
+  'icons/app-logo-192.png?v=32',
   'assets/AssetManifest.bin',
   'assets/AssetManifest.bin.json',
   'assets/FontManifest.json',
@@ -46,7 +46,7 @@ function podeGuardar(res) {
 }
 
 self.addEventListener('install', (event) => {
-  console.log('[SW v31] Instalando...');
+  console.log('[SW v32] Instalando...');
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then(async (cache) => {
@@ -68,7 +68,7 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  console.log('[SW v31] Ativando...');
+  console.log('[SW v32] Ativando...');
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((k) => k !== CACHE_NAME && k !== CACHE_EXTERNO).map((k) => caches.delete(k)))
