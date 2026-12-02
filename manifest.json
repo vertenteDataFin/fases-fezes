@@ -12,25 +12,25 @@
     "prefer_related_applications": false,
     "icons": [
         {
-            "src": "icons/app-logo-192.png?v=25",
+            "src": "icons/app-logo-192.png?v=31",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any"
         },
         {
-            "src": "icons/app-logo-512.png?v=25",
+            "src": "icons/app-logo-512.png?v=31",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any"
         },
         {
-            "src": "icons/app-logo-maskable-192.png?v=25",
+            "src": "icons/app-logo-maskable-192.png?v=31",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "maskable"
         },
         {
-            "src": "icons/app-logo-maskable-512.png?v=25",
+            "src": "icons/app-logo-maskable-512.png?v=31",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "maskable"
